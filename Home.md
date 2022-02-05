@@ -1,0 +1,2 @@
+**Welcome to the My_Kaggle_Projects wiki!**
+Hi I'm Dhanush.k, i studied Mechanical Engineering from Malnad College of Engineering, Hassan. Currently I'm a trained fresher in Data Science from Besant Technology and,I did some Data Science projects from Kaggle with each and every code explanation. So it will be easily understood to the beginners. Thank you.
